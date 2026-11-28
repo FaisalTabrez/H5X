@@ -264,6 +264,16 @@
       "participants": 502,
       "time": 1795197600,
       "url": "https://ctftime.org/event/3337/"
+    },
+    {
+      "id": 3512,
+      "title": "N0v4CTF 2026",
+      "year": 2026,
+      "place": 67,
+      "points": 3600,
+      "participants": 269,
+      "time": 1795798800,
+      "url": "https://ctftime.org/event/3512/"
     }
   ],
   "seasons": [
@@ -272,9 +282,9 @@
       "world": 121,
       "india": 10,
       "points": 393.986568118,
-      "events": 26
+      "events": 27
     }
   ],
-  "fetchedAt": "2026-11-27T23:35:18.607Z",
-  "revision": "a086cd944fb95c9d"
+  "fetchedAt": "2026-11-28T21:42:52.513Z",
+  "revision": "30a220b45a8b712d"
 }
