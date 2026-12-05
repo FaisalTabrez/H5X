@@ -279,12 +279,12 @@
   "seasons": [
     {
       "year": 2026,
-      "world": 126,
-      "india": 10,
+      "world": 127,
+      "india": 11,
       "points": 393.986568118,
       "events": 27
     }
   ],
-  "fetchedAt": "2026-12-04T17:22:54.396Z",
-  "revision": "88db6fddf645f48d"
+  "fetchedAt": "2026-12-05T23:12:57.630Z",
+  "revision": "ea222a715ac2f9a6"
 }
