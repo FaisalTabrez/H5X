@@ -274,17 +274,27 @@
       "participants": 269,
       "time": 1795798800,
       "url": "https://ctftime.org/event/3512/"
+    },
+    {
+      "id": 3480,
+      "title": "bi0sCTF 2026",
+      "year": 2026,
+      "place": 38,
+      "points": 2410,
+      "participants": 451,
+      "time": 1796446800,
+      "url": "https://ctftime.org/event/3480/"
     }
   ],
   "seasons": [
     {
       "year": 2026,
-      "world": 127,
-      "india": 11,
-      "points": 393.986568118,
-      "events": 27
+      "world": 85,
+      "india": 8,
+      "points": 455.836089881,
+      "events": 28
     }
   ],
-  "fetchedAt": "2026-12-07T02:51:17.682Z",
-  "revision": "ea222a715ac2f9a6"
+  "fetchedAt": "2026-12-08T02:24:57.040Z",
+  "revision": "2f6128ad6a85c0d1"
 }
