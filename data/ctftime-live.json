@@ -284,17 +284,27 @@
       "participants": 451,
       "time": 1796446800,
       "url": "https://ctftime.org/event/3480/"
+    },
+    {
+      "id": 3367,
+      "title": "niteCTF 2026",
+      "year": 2026,
+      "place": 122,
+      "points": 1351,
+      "participants": 1339,
+      "time": 1796990400,
+      "url": "https://ctftime.org/event/3367/"
     }
   ],
   "seasons": [
     {
       "year": 2026,
-      "world": 85,
+      "world": 87,
       "india": 8,
       "points": 455.836089881,
-      "events": 28
+      "events": 29
     }
   ],
-  "fetchedAt": "2026-12-14T10:17:11.603Z",
-  "revision": "2f6128ad6a85c0d1"
+  "fetchedAt": "2026-12-15T07:46:35.839Z",
+  "revision": "ca67c9ab373b0640"
 }
