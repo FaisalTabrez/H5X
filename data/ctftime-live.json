@@ -299,12 +299,12 @@
   "seasons": [
     {
       "year": 2026,
-      "world": 87,
-      "india": 8,
-      "points": 455.836089881,
+      "world": 89,
+      "india": 9,
+      "points": 469.075760919,
       "events": 29
     }
   ],
-  "fetchedAt": "2026-12-20T00:49:41.065Z",
-  "revision": "ca67c9ab373b0640"
+  "fetchedAt": "2026-12-20T16:14:21.645Z",
+  "revision": "72330a611217fedf"
 }
