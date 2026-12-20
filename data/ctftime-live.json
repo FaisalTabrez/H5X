@@ -294,6 +294,16 @@
       "participants": 1339,
       "time": 1796990400,
       "url": "https://ctftime.org/event/3367/"
+    },
+    {
+      "id": 3472,
+      "title": "BackdoorCTF 2026",
+      "year": 2026,
+      "place": 133,
+      "points": 5187,
+      "participants": 824,
+      "time": 1797681600,
+      "url": "https://ctftime.org/event/3472/"
     }
   ],
   "seasons": [
@@ -302,9 +312,9 @@
       "world": 89,
       "india": 9,
       "points": 469.075760919,
-      "events": 29
+      "events": 30
     }
   ],
-  "fetchedAt": "2026-12-20T16:14:21.645Z",
-  "revision": "72330a611217fedf"
+  "fetchedAt": "2026-12-20T20:11:24.431Z",
+  "revision": "8c065fad58afadf9"
 }
