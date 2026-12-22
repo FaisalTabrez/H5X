@@ -299,9 +299,9 @@
       "id": 3472,
       "title": "BackdoorCTF 2026",
       "year": 2026,
-      "place": 133,
+      "place": 135,
       "points": 5187,
-      "participants": 824,
+      "participants": 974,
       "time": 1797681600,
       "url": "https://ctftime.org/event/3472/"
     }
@@ -311,10 +311,10 @@
       "year": 2026,
       "world": 89,
       "india": 9,
-      "points": 469.075760919,
+      "points": 469.067141593,
       "events": 30
     }
   ],
-  "fetchedAt": "2026-12-22T01:50:10.368Z",
-  "revision": "8c065fad58afadf9"
+  "fetchedAt": "2026-12-22T15:49:29.025Z",
+  "revision": "b5cb6454a5e46837"
 }
