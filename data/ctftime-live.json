@@ -246,6 +246,16 @@
       "url": "https://ctftime.org/event/3082/"
     },
     {
+      "id": 3464,
+      "title": "h4ckc0n 2026",
+      "year": 2026,
+      "place": 116,
+      "points": 3300,
+      "participants": 626,
+      "time": 1794670200,
+      "url": "https://ctftime.org/event/3464/"
+    },
+    {
       "id": 3337,
       "title": "GlacierCTF 2026",
       "year": 2026,
@@ -302,9 +312,9 @@
       "world": 89,
       "india": 9,
       "points": 469.067141593,
-      "events": 29
+      "events": 30
     }
   ],
-  "fetchedAt": "2026-12-23T15:09:08.578Z",
-  "revision": "4d2fbf85cacce44f"
+  "fetchedAt": "2026-12-24T20:35:11.683Z",
+  "revision": "3356f6c91871440c"
 }
